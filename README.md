@@ -12,7 +12,7 @@
 
 - 📫 How to reach me **shreyashraykar2003@gmail.com**
 
-- 📄 Know about my experiences [View Resume]([https://drive.google.com/file/d/18G8U2eBMO7Cky7zsSxkVxX7RwvocKyK9/view?usp=sharing])
+- 📄 Know about my experiences [View Resume]((https://drive.google.com/file/d/18G8U2eBMO7Cky7zsSxkVxX7RwvocKyK9/view?usp=sharing))
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
